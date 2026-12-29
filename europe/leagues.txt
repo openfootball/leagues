@@ -222,11 +222,11 @@ cup    Cup
 1        Primera División
           | España Primera División | Primera División de España
           | Spanish Primera División
-          | Spanish Liga | La Liga
+          | Spanish Liga | La Liga | LALIGA EA SPORTS
           | Spanien Primera Division [de]
 2        Segunda División              # todo: add Liga Adelante ??
           | España Segunda División | Segunda División de España
-          | Spanish Segunda División | La Liga 2
+          | Spanish Segunda División | La Liga 2 | LALIGA HYPERMOTION
           | Spanien Segunda Division [de]
 3        Segunda División B
           | Spanien Segunda Division B [de]
